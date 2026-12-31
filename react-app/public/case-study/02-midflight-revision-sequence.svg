@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 650" width="1280" height="650" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <radialGradient id="glowL" cx="12%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#4C7DFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#070E28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="88%" cy="88%" r="45%">
+      <stop offset="0%" stop-color="#7B61FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070E28" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrLime" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BDFF65"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7AA2FF"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF5564"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="650" fill="#070E28"/>
+  <rect width="1280" height="650" fill="url(#glowL)"/>
+  <rect width="1280" height="650" fill="url(#glowR)"/>
+  <rect x="0" y="0" width="460" height="4" fill="#BDFF65"/>
+  <rect x="460" y="0" width="820" height="4" fill="#4C7DFF" opacity="0.65"/>
+  <text x="44" y="42" fill="#BDFF65" font-size="12" font-weight="700" letter-spacing="1.6">CAMPUSASSIST AI  ·  ARCHITECTURE DIAGRAM</text>
+  <text x="44" y="76" fill="#FFFFFF" font-size="26" font-weight="700">Double-Check Revision &amp; Mid-Flight Notice Replacement</text>
+  <text x="44" y="102" fill="#AFC2EA" font-size="14">Why a retired deadline cannot leak to students even when Finance updates a circular during AI generation</text>
+  <rect x="75" y="134" width="210" height="52" rx="14" fill="#122254" stroke="#7AA2FF" stroke-width="1.5"/><text x="180.0" y="153.0" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">Student</text><text x="180.0" y="173.0" fill="#C6D6FF" font-size="12" text-anchor="middle">Campus A</text>
+  <line x1="180" y1="186" x2="180" y2="612" stroke="#4C7DFF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="375" y="134" width="210" height="52" rx="14" fill="#122254" stroke="#7AA2FF" stroke-width="1.5"/><text x="480.0" y="153.0" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">CampusAssist</text><text x="480.0" y="173.0" fill="#C6D6FF" font-size="12" text-anchor="middle">Server</text>
+  <line x1="480" y1="186" x2="480" y2="612" stroke="#4C7DFF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="685" y="134" width="210" height="52" rx="14" fill="#122254" stroke="#7AA2FF" stroke-width="1.5"/><text x="790.0" y="153.0" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">Notice Register</text><text x="790.0" y="173.0" fill="#C6D6FF" font-size="12" text-anchor="middle">Revision Store</text>
+  <line x1="790" y1="186" x2="790" y2="612" stroke="#4C7DFF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="985" y="134" width="210" height="52" rx="14" fill="#122254" stroke="#BDFF65" stroke-width="1.5"/><text x="1090.0" y="153.0" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">Local Qwen</text><text x="1090.0" y="173.0" fill="#C6D6FF" font-size="12" text-anchor="middle">Allowlist AI</text>
+  <line x1="1090" y1="186" x2="1090" y2="612" stroke="#4C7DFF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="180" y1="232" x2="476" y2="232" stroke="#7AA2FF" stroke-width="2.2" marker-end="url(#arrBlue)"/><rect x="206.0" y="208" width="244" height="19" rx="6" fill="#091334" stroke="#7AA2FF" stroke-opacity="0.5"/><text x="328.0" y="221" fill="#FFFFFF" font-size="11.5" font-weight="600" text-anchor="middle">1. "When are semester fees due?"</text>
+  <line x1="480" y1="276" x2="786" y2="276" stroke="#7AA2FF" stroke-width="2.2" marker-end="url(#arrBlue)"/><rect x="504.0" y="252" width="258" height="19" rx="6" fill="#091334" stroke="#7AA2FF" stroke-opacity="0.5"/><text x="633.0" y="265" fill="#FFFFFF" font-size="11.5" font-weight="600" text-anchor="middle">2. Lookup active notice (Check #1)</text>
+  <line x1="790" y1="316" x2="484" y2="316" stroke="#A5B4FC" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arrBlue)"/><rect x="508.0" y="292" width="258" height="19" rx="6" fill="#091334" stroke="#A5B4FC" stroke-opacity="0.5"/><text x="637.0" y="305" fill="#FFFFFF" font-size="11.5" font-weight="600" text-anchor="middle">3. A-FIN-01 (Rev 01 · 15 Jan 2027)</text>
+  <line x1="480" y1="358" x2="1086" y2="358" stroke="#BDFF65" stroke-width="2.2" marker-end="url(#arrLime)"/><rect x="650.5" y="334" width="265" height="19" rx="6" fill="#091334" stroke="#BDFF65" stroke-opacity="0.5"/><text x="783.0" y="347" fill="#FFFFFF" font-size="11.5" font-weight="600" text-anchor="middle">4. Pick phrasing for Rev 01 passage</text>
+  <rect x="640" y="376" width="300" height="44" rx="10" fill="#2B1424" stroke="#FF5564" stroke-width="1.5"/>
+  <text x="790" y="395" fill="#FF8A95" font-size="11.5" font-weight="700" text-anchor="middle">NOTICE UPDATED MID-FLIGHT!</text>
+  <text x="790" y="411" fill="#FFD2D8" font-size="11" text-anchor="middle">Finance publishes A-FIN-02 (Rev 02 · 18 Jan)</text>
+  <line x1="1090" y1="452" x2="484" y2="452" stroke="#FBBF24" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arrAmb)"/><rect x="665.0" y="428" width="244" height="19" rx="6" fill="#091334" stroke="#FBBF24" stroke-opacity="0.5"/><text x="787.0" y="441" fill="#FFFFFF" font-size="11.5" font-weight="600" text-anchor="middle">5. Draft reply (15 Jan · Rev 01)</text>
+  <line x1="480" y1="494" x2="786" y2="494" stroke="#FF5564" stroke-width="2.2" marker-end="url(#arrRed)"/><rect x="493.5" y="470" width="279" height="19" rx="6" fill="#091334" stroke="#FF5564" stroke-opacity="0.5"/><text x="633.0" y="483" fill="#FFFFFF" font-size="11.5" font-weight="600" text-anchor="middle">6. Recheck active revision (Check #2)</text>
+  <line x1="790" y1="534" x2="484" y2="534" stroke="#FF5564" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#arrRed)"/><rect x="504.5" y="510" width="265" height="19" rx="6" fill="#091334" stroke="#FF5564" stroke-opacity="0.5"/><text x="637.0" y="523" fill="#FFFFFF" font-size="11.5" font-weight="600" text-anchor="middle">7. Rev 02 != Rev 01 -> STALE DRAFT!</text>
+  <rect x="330" y="548" width="300" height="28" rx="8" fill="#2B1424" stroke="#FF5564" stroke-width="1.2"/>
+  <text x="480" y="566" fill="#FF8A95" font-size="11" font-weight="700" text-anchor="middle">DISCARD DRAFT · CLEAR CACHE · RE-FETCH</text>
+  <line x1="480" y1="604" x2="184" y2="604" stroke="#BDFF65" stroke-width="2.2" marker-end="url(#arrLime)"/><rect x="178.5" y="580" width="307" height="19" rx="6" fill="#091334" stroke="#BDFF65" stroke-opacity="0.5"/><text x="332.0" y="593" fill="#FFFFFF" font-size="11.5" font-weight="600" text-anchor="middle">8. Verified Reply: 18 Jan 2027 (A-FIN-02)</text>
+</svg>

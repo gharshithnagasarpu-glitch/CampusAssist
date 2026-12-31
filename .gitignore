@@ -1,0 +1,13 @@
+dist/server/
+.env
+.env.*
+
+/react-app/node_modules
+/react-app/dist/
+/react-app/.env
+/dist/.openai/
+
+# Local dependencies and generated output
+/node_modules/
+/dist/
+*.local

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 566" width="1280" height="566" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <radialGradient id="glowL" cx="12%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#4C7DFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#070E28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="88%" cy="88%" r="45%">
+      <stop offset="0%" stop-color="#7B61FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070E28" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrLime" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BDFF65"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7AA2FF"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF5564"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="566" fill="#070E28"/>
+  <rect width="1280" height="566" fill="url(#glowL)"/>
+  <rect width="1280" height="566" fill="url(#glowR)"/>
+  <rect x="0" y="0" width="460" height="4" fill="#BDFF65"/>
+  <rect x="460" y="0" width="820" height="4" fill="#4C7DFF" opacity="0.65"/>
+  <text x="44" y="42" fill="#BDFF65" font-size="12" font-weight="700" letter-spacing="1.6">CAMPUSASSIST AI  ·  ARCHITECTURE DIAGRAM</text>
+  <text x="44" y="76" fill="#FFFFFF" font-size="26" font-weight="700">Multi-Campus Isolation &amp; O(1) Version-Aware Cache</text>
+  <text x="44" y="102" fill="#AFC2EA" font-size="14">Updating Campus A Finance invalidates only Finance answers — Hostel and Campus B remain 100% warm during peak spikes</text>
+  <rect x="44" y="136" width="560" height="390" rx="18" fill="#0D1940" stroke="#BDFF65" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="70" y="170" fill="#BDFF65" font-size="14" font-weight="700">CAMPUS A  ·  ISOLATED TENANT</text>
+  <rect x="70" y="194" width="240" height="62" rx="14" fill="#162A56" stroke="#BDFF65" stroke-width="1.5"/><text x="190.0" y="218.0" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">Finance Admin</text><text x="190.0" y="238.0" fill="#C6D6FF" font-size="12" text-anchor="middle">Publishes A-FIN-02 (18 Jan)</text>
+  <rect x="340" y="194" width="238" height="62" rx="14" fill="#132E2D" stroke="#BDFF65" stroke-width="1.5"/><text x="459.0" y="218.0" fill="#BDFF65" font-size="14" font-weight="700" text-anchor="middle">Epoch Bump (O(1))</text><text x="459.0" y="238.0" fill="#D6FFE6" font-size="12" text-anchor="middle">finance:epoch  4 -> 5</text>
+  <line x1="310" y1="225" x2="338" y2="225" stroke="#BDFF65" stroke-width="2" marker-end="url(#arrLime)"/>
+  <rect x="70" y="290" width="240" height="68" rx="14" fill="#2B1424" stroke="#FF5564" stroke-width="1.5"/><text x="190.0" y="317.0" fill="#FF8A95" font-size="14" font-weight="700" text-anchor="middle">Finance Cache</text><text x="190.0" y="337.0" fill="#FFD2D8" font-size="12" text-anchor="middle">INSTANTLY INVALIDATED</text>
+  <rect x="340" y="290" width="238" height="68" rx="14" fill="#132E2D" stroke="#34D399" stroke-width="1.5"/><text x="459.0" y="317.0" fill="#6EE7B7" font-size="14" font-weight="700" text-anchor="middle">Hostel Cache (ep=2)</text><text x="459.0" y="337.0" fill="#D1FAE5" font-size="12" text-anchor="middle">STAYS 100% WARM</text>
+  <line x1="459" y1="256" x2="190" y2="288" stroke="#FF5564" stroke-width="2" marker-end="url(#arrRed)"/>
+  <rect x="70" y="392" width="508" height="102" rx="14" fill="#101D47" stroke="#4C7DFF" stroke-width="1.5"/><text x="324.0" y="436.0" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">Isolated Storage &amp; Audit Ledger (campus-A.sqlite)</text><text x="324.0" y="456.0" fill="#C6D6FF" font-size="12" text-anchor="middle">Separate notices · separate cache namespace · separate admin RBAC · separate tickets</text>
+  <rect x="676" y="136" width="560" height="390" rx="18" fill="#0D1940" stroke="#7AA2FF" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="702" y="170" fill="#8CB2FF" font-size="14" font-weight="700">CAMPUS B  ·  ISOLATED TENANT</text>
+  <rect x="702" y="204" width="240" height="80" rx="14" fill="#13294E" stroke="#7AA2FF" stroke-width="1.5"/><text x="822.0" y="237.0" fill="#8CB2FF" font-size="14" font-weight="700" text-anchor="middle">Finance Cache (ep=1)</text><text x="822.0" y="257.0" fill="#C6D6FF" font-size="12" text-anchor="middle">22 Jan · UNTOUCHED</text>
+  <rect x="972" y="204" width="238" height="80" rx="14" fill="#132E2D" stroke="#34D399" stroke-width="1.5"/><text x="1091.0" y="237.0" fill="#6EE7B7" font-size="14" font-weight="700" text-anchor="middle">Hostel Cache (ep=3)</text><text x="1091.0" y="257.0" fill="#D1FAE5" font-size="12" text-anchor="middle">STAYS 100% WARM</text>
+  <rect x="702" y="314" width="508" height="60" rx="14" fill="#101E4A" stroke="#A5B4FC" stroke-width="1.5"/><text x="956.0" y="337.0" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">Cache Key Pattern</text><text x="956.0" y="357.0" fill="#BDFF65" font-size="12" text-anchor="middle">v1:{campus_id}:{dept}:{corpus_epoch}:{query_hash}</text>
+  <rect x="702" y="392" width="508" height="102" rx="14" fill="#101D47" stroke="#4C7DFF" stroke-width="1.5"/><text x="956.0" y="436.0" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">Isolated Storage &amp; Audit Ledger (campus-B.sqlite)</text><text x="956.0" y="456.0" fill="#C6D6FF" font-size="12" text-anchor="middle">Separate notices · separate cache namespace · separate admin RBAC · separate tickets</text>
+  <line x1="640" y1="142" x2="640" y2="520" stroke="#7AA2FF" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <rect x="576" y="302" width="128" height="44" rx="22" fill="#091334" stroke="#7AA2FF" stroke-width="1.6"/>
+  <text x="640" y="321" fill="#8CB2FF" font-size="11" font-weight="700" text-anchor="middle">ZERO LEAK</text>
+  <text x="640" y="336" fill="#C6D6FF" font-size="10" text-anchor="middle">TENANT WALL</text>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "vehicle": "TG15U5800_CAM",
+  "url": "https://go.fleetx.io/FLTXPL/dQPErbC",
+  "starts": "2026-12-16T18:52:31+05:30",
+  "expires": "2027-02-01T09:53:00+05:30",
+  "miyapur": {
+    "vehicle": "TG15U5975_CAM",
+    "url": "https://go.fleetx.io/FLTXPL/h2S7a0A",
+    "starts": "2026-12-16T18:52:31+05:30",
+    "expires": "2027-02-01T00:00:00+05:30"
+  }
+}
